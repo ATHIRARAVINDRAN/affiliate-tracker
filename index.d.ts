@@ -5,6 +5,10 @@ export interface TrackerConfig {
   apiSecret?: string;
   /** Site identifier so multiple sites land in one place, e.g. "amsterdamairportto.city". */
   site: string;
+  /** Optional: your centralized dashboard collector endpoint, e.g. "https://dash.example/collect". */
+  collectorUrl?: string;
+  /** Optional: shared ingest token sent as x-ingest-token to the collector. */
+  ingestToken?: string;
 }
 
 export interface ClickInput {
