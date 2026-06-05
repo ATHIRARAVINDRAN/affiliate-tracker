@@ -1,0 +1,22 @@
+{
+  "name": "@athira/affiliate-tracker",
+  "version": "1.0.0",
+  "description": "Reusable server-side affiliate click + event tracker (GA4 Measurement Protocol). Add to any site; change tracking in one place.",
+  "type": "module",
+  "main": "./index.js",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.d.ts", "README.md"],
+  "sideEffects": false,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ATHIRARAVINDRAN/affiliate-tracker.git"
+  }
+}
