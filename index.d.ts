@@ -44,3 +44,5 @@ export interface Tracker {
 
 /** Create a tracker bound to one GA4 property / site. */
 export function createTracker(config: TrackerConfig): Tracker;
+
+export function parseUA(ua: string): { device: string; browser: string; os: string; bot: boolean };
